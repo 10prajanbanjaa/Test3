@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Admin - Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-header">
+        <span class="demo-badge">Demo</span>
+    </div>
+
+    <div id="main-content" class="container">
+        <h2>เข้าสู่ระบบ</h2>
+        <div class="login-form">
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            
+            <div style="text-align: left; margin: 10px 0; font-size: 14px;">
+                <label style="cursor: pointer; color: #555;">
+                    <input type="checkbox" id="rememberMe" style="width: auto; margin-right: 5px;"> จดจำการเข้าสู่ระบบ
+                </label>
+            </div>
+
+            <button type="button" onclick="checkLogin()">Login</button>
+        </div>
+        <p id="error-msg"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
